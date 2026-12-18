@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>رفيق الأستاذ – دليلك في الاجتماعيات</title>
+<meta name="claude:search" content="نموذج تطبيق للأستاذ في مادة الاجتماعيات للسنة الرابعة متوسط 2026/2027. يعرض وحدات الجغرافيا ودروسها، ومحتوى كل درس (مذكرة، سندات، خرائط، وضعيات، تقويم)، وأدوات الأستاذ، منها دفتر تنقيط لحساب نقطة التقويم المستمر من 20 بخصم المخالفات. يشبه تطبيقات الدروس المدرسية على الهاتف.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf1fb;--card:#fff;--ink:#14213d;--mute:#5b6b8c;--navy:#12358f;--blue:#2457d6;--gold:#f5c518;--line:#d5e0f2;--geo:#1f7fd1;--his:#2f9e44;--civ:#7b2cbf;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1630;--card:#16224a;--ink:#eaf0ff;--mute:#9fb0d8;--line:#2a3a6e;--navy:#0a1f5c}}
+:root[data-theme="dark"]{--bg:#0d1630;--card:#16224a;--ink:#eaf0ff;--mute:#9fb0d8;--line:#2a3a6e;--navy:#0a1f5c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,Tahoma,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;min-height:100vh}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+#app{max-width:560px;margin:0 auto;padding-bottom:84px}
+header.top{background:var(--navy);color:#fff;padding:14px 16px;display:flex;align-items:center;gap:10px;position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+header.top h1{font-size:18px;margin:0;flex:1;font-weight:800}
+header.top button{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:10px;width:38px;height:38px;font-size:20px;cursor:pointer}
+.hero{background:linear-gradient(160deg,var(--navy),var(--blue));color:#fff;padding:26px 18px 30px}
+.hero h2{margin:0;font-size:34px;font-weight:800;color:var(--gold)}
+.hero p{margin:4px 0 14px;font-size:18px}
+.pill{display:inline-block;background:var(--gold);color:#1b2a5c;font-weight:800;border-radius:12px;padding:6px 16px}
+.main{padding:16px}
+.big{display:flex;align-items:center;gap:12px;width:100%;border:0;border-radius:16px;padding:16px;margin-bottom:12px;color:#fff;font:800 20px Cairo,Tahoma,sans-serif;cursor:pointer;text-align:right}
+.big span{flex:1}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px;display:flex;align-items:center;gap:12px;width:100%;text-align:right;cursor:pointer;color:var(--ink);font-family:inherit}
+.card .no{background:var(--blue);color:#fff;border-radius:10px;padding:2px 12px;font-weight:800;font-size:14px;display:inline-block}
+.card b{display:block;font-size:17px}
+.card small{color:var(--mute)}
+.card .t{flex:1}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 6px;text-align:center;font:600 14px Cairo,Tahoma,sans-serif;color:var(--ink);cursor:pointer}
+.tile i{display:block;font-style:normal;font-size:28px;margin-bottom:4px}
+.tile.on{outline:3px solid var(--gold)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.box h3{margin:0 0 6px;font-size:17px;color:var(--blue)}
+.box ul{margin:0;padding-inline-start:20px}
+.row{display:flex;gap:10px;margin:12px 0}
+.btn{flex:1;border:0;border-radius:12px;padding:12px;font:800 15px Cairo,Tahoma,sans-serif;cursor:pointer;background:var(--blue);color:#fff}
+.btn.alt{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+nav.bar{position:fixed;inset:auto 0 0;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom,0px);z-index:6}
+nav.bar div{display:flex;width:100%;max-width:560px}
+nav.bar button{flex:1;background:none;border:0;padding:8px 2px 6px;font:600 12px Cairo,Tahoma,sans-serif;color:var(--mute);cursor:pointer}
+nav.bar button i{display:block;font-style:normal;font-size:22px}
+nav.bar button.on{color:var(--blue)}
+.st{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 8px;margin-bottom:8px}.nm{flex:1;text-align:right;background:none;border:0;font:600 16px Cairo,Tahoma,sans-serif;color:var(--ink);padding:8px;cursor:pointer}.mk{min-width:62px;text-align:center;color:var(--blue)}.mk.lo{color:#d64545}.mini{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:4px 10px;font:600 13px Cairo,Tahoma,sans-serif;cursor:pointer}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 14px;font:600 14px Cairo,Tahoma,sans-serif;cursor:pointer}.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}.in{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px;font:16px Cairo,Tahoma,sans-serif;margin-bottom:8px}.un,.lg{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.toast{position:fixed;inset-inline:16px;bottom:calc(76px + env(safe-area-inset-bottom,0px));margin:auto;max-width:360px;background:#14213d;color:#fff;border-radius:12px;padding:10px 14px;text-align:center;z-index:9;display:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<nav class="bar"><div id="nav"></div></nav>
+<script>
+var D={
+ geo:{name:"الجغرافيا",icon:"🌍",col:"var(--geo)",units:[
+  {t:"الجزائر: الموقع والخصائص الطبيعية",l:[
+   {t:"الموقع الجغرافي وأهميته",g:["التعرف على الموقع الجغرافي للجزائر.","معرفة أهمية الموقع الجغرافي.","استنتاج أثر الموقع على التنمية."]},
+   {t:"التضاريس في الجزائر"},{t:"المناخ في الجزائر"},{t:"الموارد المائية في الجزائر"},{t:"الغطاء النباتي في الجزائر"}]},
+  {t:"السكان والتنمية",l:[]},
+  {t:"الاقتصاد والتنمية المستدامة",l:[]}]},
+ his:{name:"التاريخ",icon:"📜",col:"var(--his)",units:[]},
+ civ:{name:"التربية المدنية",icon:"⚖️",col:"var(--civ)",units:[]}};
+var TILES=[["📝","المذكرة"],["📎","السندات"],["📍","الخرائط"],["▶️","الوضعية الانطلاقية"],["🖼️","الصور"],["🏠","الواجب المنزلي"],["✅","التقويم"],["⭐","الوضعية الإدماجية"],["❓","اختبار قصير"]];
+var TOOLS=[["📒","دفتر التنقيط"],["🖼️","بنك الصور"],["🗺️","بنك الخرائط"],["📋","بطاقات الأستاذ"],["📄","بنك السندات"],["📊","شبكات التقويم"],["📑","الاختبارات والفروض"],["⚙️","الإعدادات"],["❔","دليل الاستخدام"],["🎧","الدعم والمساعدة"]];
+var S={v:"home",s:null,u:null,l:null,tile:null,fav:{}};
+try{S.fav=JSON.parse(localStorage.getItem("fav")||"{}")}catch(e){}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function go(v,p){for(var k in p)S[k]=p[k];S.v=v;render();window.scrollTo(0,0)}
+function head(t,back){return '<header class="top">'+(back?'<button aria-label="رجوع" onclick="'+back+'">→</button>':'')+'<h1>'+esc(t)+'</h1></header>'}
+function render(){
+ var a=document.getElementById("app"),h="";
+ if(S.v=="home"){
+  h='<section class="hero"><h2>رفيق الأستاذ</h2><p>دليلك في الاجتماعيات</p><span class="pill">السنة الرابعة متوسط · 2026/2027</span></section><div class="main"><p style="color:var(--mute);margin-top:0">كل ما يحتاجه أستاذ الاجتماعيات في مكان واحد.</p>';
+  for(var k in D)h+='<button class="big" style="background:'+D[k].col+'" onclick="go(\'units\',{s:\''+k+'\'})"><i style="font-style:normal;font-size:28px">'+D[k].icon+'</i><span>'+D[k].name+'</span>‹</button>';
+  h+='</div>';
+ }else if(S.v=="units"){
+  var d=D[S.s];h=head(d.name+" – الرابعة متوسط","go('home',{})")+'<div class="main">';
+  if(!d.units.length)h+='<div class="empty">لم تُضف وحدات '+d.name+' بعد.</div>';
+  d.units.forEach(function(u,i){h+='<button class="card" onclick="go(\'lessons\',{u:'+i+'})"><div class="t"><span class="no">الوحدة 0'+(i+1)+'</span><b>'+esc(u.t)+'</b></div>‹</button>'});
+  h+='</div>';
+ }else if(S.v=="lessons"){
+  var u=D[S.s].units[S.u];h=head("الوحدة 0"+(S.u+1)+": "+u.t,"go('units',{})")+'<div class="main">';
+  if(!u.l.length)h+='<div class="empty">دروس هذه الوحدة لم تُضف بعد.</div>';
+  u.l.forEach(function(l,i){h+='<button class="card" onclick="go(\'lesson\',{l:'+i+',tile:null})"><div class="t"><span class="no">الدرس 0'+(i+1)+'</span><b>'+esc(l.t)+'</b></div>‹</button>'});
+  h+='</div>';
+ }else if(S.v=="lesson"){
+  var l=D[S.s].units[S.u].l[S.l],key=S.s+S.u+S.l;
+  h=head("الدرس 0"+(S.l+1)+": "+l.t,"go('lessons',{})")+'<div class="main">';
+  if(l.g)h+='<div class="box"><h3>🎯 أهداف الدرس</h3><ul>'+l.g.map(function(x){return'<li>'+esc(x)+'</li>'}).join("")+'</ul></div>';
+  h+='<div class="grid">'+TILES.map(function(t,i){return'<button class="tile'+(S.tile===i?' on':'')+'" onclick="S.tile='+i+';render()"><i>'+t[0]+'</i>'+t[1]+'</button>'}).join("")+'</div>';
+  if(S.tile!==null)h+='<div class="box" style="margin-top:12px"><h3>'+TILES[S.tile][1]+'</h3>لم يُضف هذا المحتوى بعد. هنا سيظهر ملف الدرس عند إضافته.</div>';
+  h+='<div class="row"><button class="btn" onclick="S.fav[\''+key+'\']=!S.fav[\''+key+'\'];try{localStorage.setItem(\'fav\',JSON.stringify(S.fav))}catch(e){}render()">'+(S.fav[key]?'★ في المفضلة':'☆ أضف إلى المفضلة')+'</button></div></div>';
+ }else if(S.v=="fav"){
+  h=head("المفضلة")+'<div class="main">';var n=0;
+  for(var s in D)D[s].units.forEach(function(u,ui){u.l.forEach(function(l,li){if(S.fav[s+ui+li]){n++;h+='<button class="card" onclick="go(\'lesson\',{s:\''+s+'\',u:'+ui+',l:'+li+',tile:null})"><div class="t"><b>'+esc(l.t)+'</b><small>'+D[s].name+'</small></div>‹</button>'}})});
+  if(!n)h+='<div class="empty">لا توجد دروس في المفضلة. افتح درسًا واضغط «أضف إلى المفضلة».</div>';
+  h+='</div>';
+ }else if(S.v=="tools"){
+  h=head("أدوات الأستاذ")+'<div class="main"><div class="grid">'+TOOLS.map(function(t){return'<button class="tile" onclick="toolGo(\''+t[1]+'\')"><i>'+t[0]+'</i>'+t[1]+'</button>'}).join("")+'</div></div>';
+ }
+ if(S.v=='grade')h=gradeView();else if(S.v=='class')h=classView();
+ a.innerHTML=h;
+ var N=[["home","🏠","الرئيسية"],["tools","🧰","الأدوات"],["fav","⭐","المفضلة"]];
+ document.getElementById("nav").innerHTML=N.map(function(n){var on=(S.v==n[0])||(n[0]=='tools'&&(S.v=='grade'||S.v=='class'))||(n[0]=="home"&&["units","lessons","lesson"].indexOf(S.v)>-1);return'<button class="'+(on?'on':'')+'" onclick="go(\''+n[0]+'\',{})"><i>'+n[1]+'</i>'+n[2]+'</button>'}).join("");
+}
+var G={classes:[],rules:[{n:'غياب',p:0.5},{n:'نسيان الأدوات',p:0.5}]};
+try{var raw=localStorage.getItem('gb');if(raw){var o=JSON.parse(raw);if(o&&o.classes&&o.rules)G=o}}catch(e){}
+var R=0,UNDO=null,CI=0,OPEN=null,ARM=null;
+function gsave(){try{localStorage.setItem('gb',JSON.stringify(G))}catch(e){}}
+function mark(s){var t=0;s.log.forEach(function(x){t+=x.p});return Math.max(0,20-t)}
+function fmt(n){return String(Math.round(n*100)/100)}
+function toast(m){var t=document.getElementById('tt');if(!t){t=document.createElement('div');t.id='tt';t.className='toast';document.body.appendChild(t)}t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(function(){t.style.display='none'},2400)}
+function toolGo(n){if(n==='دفتر التنقيط')go('grade',{});else toast('قريبًا')}
+function openClass(i){CI=i;OPEN=null;ARM=null;UNDO=null;go('class',{})}
+function tog(i){OPEN=OPEN===i?null:i;ARM=null;render()}
+function readF(el){if(el.files[0])rd(el.files[0],'utf-8')}
+function rd(f,enc){var r=new FileReader();r.onload=function(){var s=String(r.result);if(enc==='utf-8'&&s.indexOf('\uFFFD')>-1)return rd(f,'windows-1256');var out=[];s.split(/\r?\n/).forEach(function(l){var p=l.split(/[,;\t]/).map(function(x){return x.trim().replace(/^\"|\"$/g,'')}).filter(function(x){return x&&/[^\d\s.]/.test(x)});if(p.length)out.push(p.join(' '))});var t=document.getElementById('cl');t.value=(t.value?t.value+'\n':'')+out.join('\n');toast(out.length+' اسمًا مستوردًا')};r.readAsText(f,enc)}
+function addClass(){var n=document.getElementById('cn').value.trim()||('قسم '+(G.classes.length+1));var L=document.getElementById('cl').value.split(/\r?\n/).map(function(x){return x.trim()}).filter(Boolean);if(!L.length){toast('أضف أسماء التلاميذ أولًا');return}G.classes.push({name:n,students:L.map(function(x){return{n:x,log:[]}})});gsave();go('grade',{})}
+function addRule(){var n=document.getElementById('rn').value.trim(),p=parseFloat(document.getElementById('rp').value);if(!n||!(p>0)){toast('اكتب اسم المخالفة ومقدار الخصم');return}G.rules.push({n:n,p:p});R=G.rules.length-1;gsave();render()}
+function hit(i){var s=G.classes[CI].students[i],r=G.rules[R];s.log.push({r:r.n,p:r.p,d:new Date().toLocaleDateString('ar-DZ')});UNDO={i:i,t:s.n+': −'+fmt(r.p)+' ('+r.n+')'};ARM=null;gsave();render()}
+function undo(){if(!UNDO)return;G.classes[CI].students[UNDO.i].log.pop();UNDO=null;gsave();render()}
+function delLog(i,j){G.classes[CI].students[i].log.splice(j,1);UNDO=null;gsave();render()}
+function arm(k){if(ARM!==k){ARM=k;render();return}ARM=null;var c=G.classes[CI];if(k===-1)c.students.forEach(function(s){s.log=[]});else if(k===-2){G.classes.splice(CI,1);gsave();go('grade',{});return}else{c.students.splice(k,1);OPEN=null}UNDO=null;gsave();render()}
+function copyAll(){var t=G.classes[CI].students.map(function(s){return s.n+'\t'+fmt(mark(s))}).join('\n');try{navigator.clipboard.writeText(t).then(function(){toast('تم النسخ، الصقه في إكسل')},function(){toast('تعذر النسخ')})}catch(e){toast('تعذر النسخ')}}
+function gradeView(){var h=head('دفتر التنقيط',`go('tools',{})`)+`<div class='main'>`;
+ if(!G.classes.length)h+=`<div class='empty'>أضف قسمًا ثم ارفع قائمة تلاميذه.</div>`;
+ G.classes.forEach(function(c,i){h+=`<button class='card' onclick='openClass(${i})'><div class='t'><b>${esc(c.name)}</b><small>${c.students.length} تلميذ</small></div>‹</button>`});
+ h+=`<div class='box'><h3>قسم جديد</h3><input id='cn' class='in' placeholder='اسم القسم، مثال: 4م1'><textarea id='cl' class='in' rows='6' placeholder='الصق أسماء التلاميذ، اسم في كل سطر'></textarea><p style='margin:0 0 8px;color:var(--mute);font-size:14px'>أو ارفع ملف CSV أو TXT. من إكسل: احفظ الملف بصيغة CSV، أو انسخ عمود الأسماء والصقه هنا.</p><input type='file' id='cf' accept='.csv,.txt' onchange='readF(this)'><div class='row'><button class='btn' onclick='addClass()'>إضافة القسم</button></div></div></div>`;return h}
+function classView(){var c=G.classes[CI];var h=head(c.name,`go('grade',{})`)+`<div class='main'>`;
+ if(UNDO)h+=`<div class='box un'><span>${esc(UNDO.t)}</span><button class='mini' onclick='undo()'>تراجع</button></div>`;
+ h+=`<div class='box'><h3>اختر المخالفة ثم المس اسم التلميذ</h3><div class='chips'>`+G.rules.map(function(r,i){return`<button class='chip${R===i?' on':''}' onclick='R=${i};render()'>${esc(r.n)} −${fmt(r.p)}</button>`}).join('')+`</div><div class='row'><input id='rn' class='in' placeholder='مخالفة جديدة'><input id='rp' class='in' type='number' step='0.25' min='0' value='0.5' style='max-width:80px'><button class='btn' style='flex:0 0 auto' onclick='addRule()'>+</button></div></div>`;
+ c.students.forEach(function(s,i){var m=mark(s);h+=`<div class='st'><button class='nm' onclick='hit(${i})'>${esc(s.n)}</button><b class='mk${m<10?' lo':''}'>${fmt(m)}/20</b><button class='mini' onclick='tog(${i})'>سجل</button></div>`;
+  if(OPEN===i){h+=`<div class='box'>`+(s.log.length?s.log.map(function(x,j){return`<div class='lg'><span>${esc(x.r)} −${fmt(x.p)} · ${esc(x.d)}</span><button class='mini' onclick='delLog(${i},${j})'>×</button></div>`}).join(''):`<span style='color:var(--mute)'>لا مخالفات مسجلة.</span>`)+`<div class='row'><button class='btn alt' onclick='arm(${i})'>${ARM===i?'اضغط مرة أخرى للتأكيد':'حذف التلميذ'}</button></div></div>`}});
+ h+=`<div class='row'><button class='btn' onclick='copyAll()'>نسخ النقاط</button></div><div class='row'><button class='btn alt' onclick='arm(-1)'>${ARM===-1?'اضغط مرة أخرى للتأكيد':'فصل جديد: تصفير النقاط'}</button><button class='btn alt' onclick='arm(-2)'>${ARM===-2?'اضغط مرة أخرى للتأكيد':'حذف القسم'}</button></div></div>`;return h}
+render();
+</script>
+</body>
+</html>
